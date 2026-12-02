@@ -8,7 +8,7 @@ fi
 
 mkdir $year
 cd $year
-for i in {01..25}
+for i in {01..12}
 do
   mkdir "day_$i"
   cd "day_$i"
